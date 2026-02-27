@@ -1,0 +1,57 @@
+@using CSI402.ViewModels
+@model ProjectUserViewModel
+
+@{
+    ViewData["Title"] = "Register Page";
+    Layout = "_ProjectLayout";
+}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body p-4">
+                <h2 class="card-title text-center mb-4">สมัครสมาชิก</h2>
+
+                <form method="post">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="name" class="form-label">ชื่อ</label>
+                            <input type="text" class="form-control" id="name" placeholder="ชื่อของคุณ" required asp-for="Name">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="lastname" class="form-label">นามสกุล</label>
+                            <input type="text" class="form-control" id="lastname" placeholder="นามสกุลของคุณ" required asp-for="Lastname">
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">อีเมล</label>
+                        <input type="email" class="form-control" id="email" placeholder="example@gmail.com" required asp-for="Email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="phonenumber" class="form-label">เบอร์โทรศัพท์</label>
+                        <input type="tel" class="form-control" id="phonenumber" placeholder="06x-xxxx-xxxx" required asp-for="PhoneNumber">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="password" class="form-label">รหัสผ่าน</label>
+                        <input type="password" class="form-control" id="password" placeholder="ใช้อย่างน้อย 8 ตัวอักษร" required minlength="8" asp-for="Password">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="confirmPassword" class="form-label">ยืนยันรหัสผ่าน</label>
+                        <input type="password" class="form-control" id="confirmPassword" placeholder="ยืนยันรหัสผ่านอีกครั้ง" required minlength="8">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 mb-3">สมัครสมาชิก</button>
+                </form>
+
+                <div class="border-top pt-3 text-center">
+                    <p>มีบัญชีอยู่แล้ว? <a asp-controller="Project" asp-action="Login" class="text-decoration-none">เข้าสู่ระบบ</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
