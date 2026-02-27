@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\66075070\\CSI-402\\CSI402.csproj": {}
+    "D:\\66075070\\CSI-402-MySQL\\CSI402.csproj": {}
   },
   "projects": {
-    "D:\\66075070\\CSI-402\\CSI402.csproj": {
+    "D:\\66075070\\CSI-402-MySQL\\CSI402.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\66075070\\CSI-402\\CSI402.csproj",
+        "projectUniqueName": "D:\\66075070\\CSI-402-MySQL\\CSI402.csproj",
         "projectName": "CSI402",
-        "projectPath": "D:\\66075070\\CSI-402\\CSI402.csproj",
+        "projectPath": "D:\\66075070\\CSI-402-MySQL\\CSI402.csproj",
         "packagesPath": "C:\\Users\\5-903\\.nuget\\packages\\",
-        "outputPath": "D:\\66075070\\CSI-402\\obj\\",
+        "outputPath": "D:\\66075070\\CSI-402-MySQL\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\5-903\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -46,19 +46,23 @@
           "dependencies": {
             "Microsoft.EntityFrameworkCore": {
               "target": "Package",
-              "version": "[9.0.0, )"
+              "version": "[10.0.3, )"
             },
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
-              "version": "[9.0.0, )"
+              "version": "[10.0.3, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[10.0.3, )"
             },
             "Microsoft.EntityFrameworkCore.Tools": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
-              "version": "[9.0.0, )"
+              "version": "[10.0.3, )"
             },
             "Pomelo.EntityFrameworkCore.MySql": {
               "target": "Package",
